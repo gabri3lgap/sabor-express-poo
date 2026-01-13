@@ -1,19 +1,15 @@
 from modelos.restaurante import Restaurante
-
+from modelos.cardapio.bebida import Bebida
+from modelos.cardapio.prato import Prato
 
 restaurante_italiano = Restaurante('Il Pizzaiola', 'Italiana')
-restaurante_frances = Restaurante('lescargot', 'Francesa')
-restaurante_mexicano = Restaurante('La Tortilla', 'Mexicana')
-
-restaurante_italiano.receber_avaliacao('Gab', 7)
-restaurante_italiano.receber_avaliacao('Ala', 3)
-restaurante_italiano.receber_avaliacao('Val', 9)
-
-restaurante_mexicano.alternar_estado()
+prato_mozzarella = Prato('Pizza de mozzarella', 35.00, 'A melhor pizza de mozzarella de toda Milano!')
+bebida_refri = Bebida('Refri de cola', 5.00, 'Uma bebida refrescante para alegrar seu dia!')
 
 
 def main():
-    Restaurante.listar_restaurantes()
+    print(prato_mozzarella)
+    print(bebida_refri)
 
 if __name__ == '__main__':
     main()
